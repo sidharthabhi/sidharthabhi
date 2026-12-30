@@ -1,5 +1,5 @@
 <a href="https://github.com/sidharthabhi">
-  <img src="assets/header.svg" width="100%" alt="Sidhartha Tummanapally. MSc AI at Heriot-Watt, machine learning, data, full-stack." />
+  <img src="assets/wave-header.svg" width="100%" alt="Sidhartha Tummanapally. MSc AI at Heriot-Watt, machine learning, data, full-stack." />
 </a>
 
 <div align="center">
@@ -78,7 +78,7 @@ while True:
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://medicore-hms-alpha.vercel.app"><img src="assets/medicore.png" width="100%" alt="🏥 &nbsp; MediCore HMS screenshot" /></a>
+<a href="https://medicore-hms-alpha.vercel.app"><img src="assets/shot-medicore.png" width="100%" alt="🏥 &nbsp; MediCore HMS screenshot" /></a>
 
 <h3 align="center">🏥 &nbsp; MediCore HMS</h3>
 
@@ -104,7 +104,7 @@ while True:
 </td>
 <td width="50%" valign="top">
 
-<a href="https://dif-web.onrender.com"><img src="assets/dif.png" width="100%" alt="🧠 &nbsp; Decision Intelligence Framework screenshot" /></a>
+<a href="https://dif-web.onrender.com"><img src="assets/shot-dif.png" width="100%" alt="🧠 &nbsp; Decision Intelligence Framework screenshot" /></a>
 
 <h3 align="center">🧠 &nbsp; Decision Intelligence Framework</h3>
 
@@ -132,7 +132,7 @@ while True:
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/sidharthabhi/f1-strategy-intelligence"><img src="assets/f1.png" width="100%" alt="🏎️ &nbsp; F1 Strategy Intelligence screenshot" /></a>
+<a href="https://github.com/sidharthabhi/f1-strategy-intelligence"><img src="assets/shot-f1.png" width="100%" alt="🏎️ &nbsp; F1 Strategy Intelligence screenshot" /></a>
 
 <h3 align="center">🏎️ &nbsp; F1 Strategy Intelligence</h3>
 
@@ -157,7 +157,7 @@ while True:
 </td>
 <td width="50%" valign="top">
 
-<a href="https://career-ledger-taupe.vercel.app"><img src="assets/ledger.png" width="100%" alt="📋 &nbsp; Career Ledger screenshot" /></a>
+<a href="https://career-ledger-taupe.vercel.app"><img src="assets/shot-ledger.png" width="100%" alt="📋 &nbsp; Career Ledger screenshot" /></a>
 
 <h3 align="center">📋 &nbsp; Career Ledger</h3>
 
@@ -210,6 +210,8 @@ Completed **1,200+ RLHF tasks** on image-generation models: rating outputs, rewr
 <h4>Languages, ML & Analytics</h4>
 
 <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" />
+
+<br>
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
