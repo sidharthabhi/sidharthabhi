@@ -1,25 +1,26 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 
 <a href="https://github.com/sidharthabhi">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Sidhartha%20Tummanapally&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Data%20%E2%80%A2%20Full-stack%20%E2%80%94%20decision-grade%20systems%20on%20messy%20data&descAlignY=60&descSize=18&descAlign=50" width="100%" alt="Sidhartha Tummanapally" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Sidhartha%20Tummanapally&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MSc%20Artificial%20Intelligence%20%40%20Heriot-Watt%20%E2%80%A2%20ML%20%E2%80%A2%20Data&descAlignY=60&descSize=18&descAlign=50" width="100%" alt="Sidhartha Tummanapally" />
 </a>
 
 <div align="center">
 
 <a href="https://github.com/sidharthabhi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=600&color=60A5FA&center=true&vCenter=true&width=820&height=50&lines=%F0%9F%A4%96+LLM+post-training+%E2%80%A2+1%2C200%2B+RLHF+tasks+shipped;%F0%9F%8F%A5+Live+17-module+Hospital+Management+System;%F0%9F%93%8A+SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+on+179K%2B-row+datasets;%F0%9F%8E%A7+Deep+learning%3A+74.9%25+on+UrbanSound8K+%2810-fold+CV%29;%F0%9F%8E%93+B.Tech+CSE+(Data+Science)+'26+%E2%80%A2+Open+to+work" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=600&color=60A5FA&center=true&vCenter=true&width=820&height=50&lines=%F0%9F%8E%93+Incoming+MSc+AI+%40+Heriot-Watt%2C+Edinburgh;%F0%9F%8E%A7+Deep+learning%3A+74.9%25+on+UrbanSound8K+%2810-fold+CV%29;%F0%9F%A4%96+LLM+post-training+%E2%80%A2+1%2C200%2B+RLHF+tasks;%F0%9F%8F%A5+3+live+apps+in+production;%F0%9F%8F%8E%EF%B8%8F+208K%2B+F1+laps%2C+21+SQL+queries" alt="Typing intro" />
 </a>
 
 <p>
-  <a href="https://linkedin.com/in/sidhartha-tummanapally-a79136288"><img src="https://img.shields.io/badge/OPEN_TO_WORK-22C55E?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0D1117" alt="Open to work" /></a>
-  <img src="https://img.shields.io/badge/HYDERABAD_%7C_BANGALORE_%7C_REMOTE-60A5FA?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D1117" alt="Hyderabad, Bangalore, Remote" />
-  <img src="https://img.shields.io/badge/B.TECH_CSE_(DS)_'26-F59E0B?style=for-the-badge&logo=academia&logoColor=white&labelColor=0D1117" alt="B.Tech 2026" />
+  <img src="https://img.shields.io/badge/MSC_AI-HERIOT--WATT_UNIVERSITY-60A5FA?style=for-the-badge&labelColor=0D1117" alt="MSc AI, Heriot-Watt University" />
+  <img src="https://img.shields.io/badge/EDINBURGH-FROM_JAN_2027-22C55E?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0D1117" alt="Edinburgh from January 2027" />
+  <img src="https://img.shields.io/badge/B.TECH_CSE_(DS)-2026-F59E0B?style=for-the-badge&labelColor=0D1117" alt="B.Tech CSE (Data Science) 2026" />
 </p>
 
 <p>
   <a href="https://sidharthabhi.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=githubpages&logoColor=60a5fa" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/sidhartha-tummanapally-a79136288"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
   <a href="mailto:sidhartha1611@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=60a5fa" alt="Email" /></a>
+  <a href="https://www.kaggle.com/abhi1611"><img src="https://img.shields.io/badge/Kaggle-0D1117?style=flat-square&logo=kaggle&logoColor=60a5fa" alt="Kaggle" /></a>
   <img src="https://komarev.com/ghpvc/?username=sidharthabhi&label=Profile%20views&color=60a5fa&style=flat-square" alt="Profile views" />
 </p>
 
@@ -33,29 +34,29 @@
 
 ```python
 class Sidhartha:
-    """CS (Data Science) grad. I build ML models, data pipelines and
-    full-stack apps — and I care whether the numbers are actually right."""
+    """Incoming MSc AI student. I build ML experiments, data pipelines and
+    full-stack apps, and I check that the numbers are actually right."""
 
     name       = "Sidhartha Tummanapally"   # Abhi
-    education  = "B.Tech CSE (Data Science), SR University · 2026"
+    education  = ["MSc Artificial Intelligence, Heriot-Watt University · Jan 2027 – May 2028",
+                  "B.Tech CSE (Data Science), SR University · 2026"]
     experience = "LLM Post-Training Associate Intern @ Ethara AI"
-    location   = "Hyderabad, India · open to Bangalore & remote"
-    signature  = "Honest numbers. Auditable decisions."
+    location   = "Hyderabad, India → Edinburgh, UK (Jan 2027)"
 
     stack = {
-        "ml / ai":   ["scikit-learn", "CNNs / ResNet", "OpenCLIP", "RLHF", "RAG"],
+        "ml / ai":   ["scikit-learn", "CNNs / ResNet", "OpenCLIP", "LLM evaluation", "RLHF"],
         "data":      ["SQL", "PostgreSQL", "Python", "Pandas", "Power BI", "Excel"],
-        "ship":      ["FastAPI", "React", "Next.js", "TypeScript", "Prisma"],
+        "ship":      ["FastAPI", "React", "Next.js", "TypeScript", "Docker"],
     }
 
-    looking_for = ["Data Analyst", "Business Analyst", "GenAI / ML Engineer", "SWE"]
+    looking_for = ["Machine learning", "LLM evaluation", "Applied AI"]
 ```
 
 <!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
 
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="28"> &nbsp;Experience
 
-**LLM Post-Training Associate Intern — Ethara AI** &nbsp;·&nbsp; *Jan 2026 – May 2026 · Remote*
+**LLM Post-Training Associate Intern — Ethara AI** &nbsp;·&nbsp; *Feb 2026 – May 2026 · Remote*
 
 - Completed **1,200+ RLHF annotation tasks** on image-generation models — rating outputs, rewriting prompts, flagging failure modes
 - Contributed to a **15% improvement** in model response quality through structured feedback
@@ -66,6 +67,17 @@ class Sidhartha:
 <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> &nbsp;Featured builds
+
+### 🔬 &nbsp;ML & analytics work
+
+| Project | What it shows | Result |
+|---|---|---|
+| 🎧 **UrbanSound8K audio classification** | Mel-spectrograms + custom CNN vs ResNet18, SpecAugment, official 10-fold CV, Grad-CAM | **74.9% ± 6.2%**; found a significant augmentation × model-capacity interaction (p < 0.001) |
+| 👕 **Product intelligence with OpenCLIP** | One ViT-B/32 backbone for recommendations, de-duplication and text-to-image search on fashion products | Three features from one shared embedding space |
+| 🚚 **Supply Chain Decision Intelligence** | Supplier risk modelling on **179K+ transactions** across 45 suppliers, Power BI dashboard | Random Forest **AUC 0.80**, 66 prioritised actions |
+| 🏦 **"Two Numbers Don't Match"** | Multi-system bank reconciliation: SQL investigation, data-quality memo | **₹52.9L** gap traced to six root causes, down to a ₹116.95 residual |
+
+### 🚀 &nbsp;Apps & systems
 
 <table>
 <tr>
@@ -119,17 +131,19 @@ class Sidhartha:
 <h3 align="center">🧠 &nbsp;Decision Intelligence Framework</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Review_time-2--4h_%E2%86%92_%3C2s-F59E0B?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/SME_types-7-60A5FA?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Status-Live-22C55E?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Tests-86-60A5FA?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Roles-30-F59E0B?style=flat-square&labelColor=0D1117" />
 </p>
 
-> Turns raw Excel performance data into auditable Hike / Retain / Under Review decisions for SMEs — **under 2 seconds** per upload instead of 2–4 hours of manual review.
+> Explainable performance reviews for small businesses: upload a monthly Excel sheet, get a Hike / Retain / Under Review suggestion with its reasoning, in **under 2 seconds** instead of 2–4 hours.
 
-**The hard part →** A 7-stage validation pipeline, a linear-regression trend engine and penalty-based confidence scoring (30–100%), with a reasoning trace behind every recommendation.
+**The hard part →** A 7-stage validation pipeline, least-squares trend analysis and confidence scoring (30–100%) across **7 business types**, plus a decision log that records when owners override the system.
 
-<code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Python</code>
+<code>FastAPI</code> <code>React 19</code> <code>PostgreSQL</code> <code>Docker</code> <code>GitHub Actions</code>
 
 <p align="center">
+<a href="https://dif-web.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-0D1117?style=for-the-badge&logo=render&logoColor=white" /></a>
 <a href="https://github.com/sidharthabhi/decision-intelligence-framework"><img src="https://img.shields.io/badge/Code-0D1117?style=for-the-badge&logo=github&logoColor=60a5fa" /></a>
 </p>
 
@@ -139,15 +153,15 @@ class Sidhartha:
 <h3 align="center">🏎️ &nbsp;F1 Strategy Intelligence</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-In_progress-F59E0B?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Scale-193K%2B_laps-60A5FA?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Races-149-F59E0B?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Scale-208K%2B_laps-60A5FA?style=flat-square&labelColor=0D1117" />
 </p>
 
-> ETL from **4 APIs** loading **193K+ laps** and 12K+ pit stops across 7 seasons into a normalised SQLite warehouse.
+> Seven F1 seasons (2018–2024) from the FastF1 and Ergast APIs: **208,962 laps** and 10,319 pit stops in a normalised SQLite database, with an interactive HTML dashboard.
 
-**The hard part →** A 7-condition lap-validity flag (in/out laps, safety car, deleted times), checked against races like 2018 Germany and 2021 Abu Dhabi before any analysis runs on top. SQL analysis layer and Power BI report in progress.
+**The hard part →** A 7-condition clean-lap filter defined once and reused by all **21 SQL queries**, which cover undercuts, safety-car recovery and tyre degradation (a linear regression written in plain SQL).
 
-<code>Python</code> <code>Pandas</code> <code>SQL</code> <code>SQLite</code> <code>Power BI</code>
+<code>Python</code> <code>Pandas</code> <code>SQL</code> <code>SQLite</code> <code>Chart.js</code>
 
 <p align="center">
 <a href="https://github.com/sidharthabhi/f1-strategy-intelligence"><img src="https://img.shields.io/badge/Code-0D1117?style=for-the-badge&logo=github&logoColor=60a5fa" /></a>
@@ -156,15 +170,6 @@ class Sidhartha:
 </td>
 </tr>
 </table>
-
-### 🔬 &nbsp;ML & analytics work
-
-| Project | What it shows | Result |
-|---|---|---|
-| 🎧 **UrbanSound8K audio classification** | Mel-spectrograms + custom CNN vs ResNet18, SpecAugment, official 10-fold CV, Grad-CAM | **74.9% ± 6.2%**; found a significant augmentation × model-capacity interaction (p < 0.001) |
-| 👕 **Product intelligence with OpenCLIP** | One ViT-B/32 backbone for recommendations, de-duplication and text-to-image search on fashion products | Three features from one shared embedding space |
-| 🚚 **Supply Chain Decision Intelligence** | Supplier risk modelling on **179K+ transactions** across 45 suppliers, Power BI dashboard | Random Forest **AUC 0.80**, 66 prioritised actions |
-| 🏦 **"Two Numbers Don't Match"** | Multi-system bank reconciliation: SQL investigation, data-quality memo | **₹52.9L** gap traced to six root causes, down to a ₹116.95 residual |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="3" />
 
@@ -184,7 +189,7 @@ class Sidhartha:
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 
 **Build & ship**<br>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,fastapi,prisma,tailwind,vercel,git,github,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,fastapi,prisma,tailwind,docker,vercel,git,github,linux&theme=dark" />
 
 </div>
 
@@ -214,7 +219,7 @@ IBM Machine Learning with Python · Microsoft Azure Machine Learning
 <tr>
 <td align="center" width="25%"><h3>1,200+</h3>RLHF tasks at Ethara AI</td>
 <td align="center" width="25%"><h3>&lt; 2 sec</h3>per appraisal<br><sub>(was 2–4 hours)</sub></td>
-<td align="center" width="25%"><h3>17 modules</h3>live in MediCore HMS</td>
+<td align="center" width="25%"><h3>3 live apps</h3>in production</td>
 <td align="center" width="25%"><h3>400 → 1,630+</h3>E-Gaming Club members as President</td>
 </tr>
 </table>
@@ -226,14 +231,9 @@ IBM Machine Learning with Python · Microsoft Azure Machine Learning
 ## <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHy/giphy.gif" width="28"> &nbsp;Right now
 
 ```yaml
-building:
-  - RAG evaluation platform: vector vs hybrid vs graph retrieval, measured on
-                             groundedness, hallucination and calibration
-  - F1 Strategy Intelligence: SQL analysis layer + Power BI report
-  - Crop-stress detection:    unsupervised NDVI/NDWI anomaly detection from satellite imagery
-
-open_to: ["Data Analyst", "Business Analyst", "GenAI / ML Engineer", "SWE"]
-where:   ["Hyderabad", "Bangalore", "Remote"]
+now:      Moving to Edinburgh for the MSc in Artificial Intelligence (starts January 2027)
+next_up:  Crop-stress detection, unsupervised NDVI/NDWI anomaly detection from satellite imagery
+open_to:  Research and engineering opportunities in ML, LLM evaluation and applied AI
 ```
 
 <div align="center">
