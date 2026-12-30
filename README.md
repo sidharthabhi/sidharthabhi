@@ -1,41 +1,40 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Sidhartha Tummanapally. MSc Artificial Intelligence, Heriot-Watt University, Edinburgh, from January 2027.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Sidhartha Tummanapally. MSc Artificial Intelligence, Heriot-Watt University, Edinburgh, from January 2027.">
 
-<sub>The lines are the 2018 German Grand Prix, every driver's position on every lap, drawn from my <a href="https://github.com/sidharthabhi/f1-strategy-intelligence">F1 database</a>. Hamilton is the one in colour.</sub>
+<sub>Every driver's position on every lap of the 2018 German Grand Prix, from my <a href="https://github.com/sidharthabhi/f1-strategy-intelligence">F1 database</a>. Hamilton, in turquoise, goes from P13 to the win.</sub>
 
-I'm Abhi. I finished a B.Tech in Computer Science (Data Science) at SR University in 2026 and I'm moving from Hyderabad to Edinburgh for the MSc. I train models, build the apps around them, and spend a lot of time checking whether a result is real.
+I'm Abhi. I train models, build the apps around them, and spend a lot of time checking whether a result is real. I'm moving from Hyderabad to Edinburgh for the MSc and looking for research and engineering work in machine learning, LLM evaluation and applied AI.
 
-I'm looking for research and engineering work in machine learning, LLM evaluation and applied AI.
+**[Portfolio](https://sidharthabhi.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/sidhartha-tummanapally-a79136288)** · **[Kaggle](https://www.kaggle.com/abhi1611)** · **[Email](mailto:sidhartha1611@gmail.com)**
 
-[Portfolio](https://sidharthabhi.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/sidhartha-tummanapally-a79136288) · [Kaggle](https://www.kaggle.com/abhi1611) · [sidhartha1611@gmail.com](mailto:sidhartha1611@gmail.com)
+## Built and running
+
+<p align="center">
+<a href="https://medicore-hms-alpha.vercel.app"><img src="assets/medicore.png" width="49%" alt="MediCore HMS: a hospital system with 17 modules and a dashboard for each of 8 roles"></a>
+<a href="https://dif-web.onrender.com"><img src="assets/dif.png" width="49%" alt="Decision Intelligence Framework: explained performance reviews from a monthly Excel sheet"></a>
+<a href="https://github.com/sidharthabhi/f1-strategy-intelligence"><img src="assets/f1.png" width="49%" alt="F1 Strategy Intelligence: 208,962 laps, 149 races and 21 SQL queries"></a>
+<a href="https://career-ledger-taupe.vercel.app"><img src="assets/ledger.png" width="49%" alt="Career Ledger: job applications, and the skills they keep asking for"></a>
+</p>
+
+| | Built with | |
+|:--|:--|:--|
+| MediCore HMS | Next.js, TypeScript, Prisma, PostgreSQL | [Demo](https://medicore-hms-alpha.vercel.app) · [Code](https://github.com/sidharthabhi/medicore-hms) |
+| Decision Intelligence | FastAPI, React, PostgreSQL, 86 automated tests | [Demo](https://dif-web.onrender.com) · [Code](https://github.com/sidharthabhi/decision-intelligence-framework) |
+| F1 Strategy Intelligence | Python, Pandas, SQLite, Chart.js | [Code](https://github.com/sidharthabhi/f1-strategy-intelligence) |
+| Career Ledger | FastAPI, React, PostgreSQL | [Demo](https://career-ledger-taupe.vercel.app) · [Code](https://github.com/sidharthabhi/career-ledger) |
 
 ## When does data augmentation hurt?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/specaugment-dark.svg">
-  <img src="assets/specaugment-light.svg" width="100%" alt="Slope chart. Both models start near 70.7% accuracy. With SpecAugment the small CNN drops 1.5 points and ResNet18 gains 4.2 points, reaching 74.9%.">
-</picture>
+<img src="assets/specaugment.svg" width="100%" alt="Both models start near 70.7% accuracy. With SpecAugment the small CNN drops 1.5 points and ResNet18 gains 4.2 points, reaching 74.9%.">
 
-I trained a small CNN and a ResNet18 to recognise city sounds in UrbanSound8K. Without augmentation they tied at about 70.7%. SpecAugment then made the small network worse and the larger one better, and the gap between those two effects is significant (t = 4.96, p < 0.001). The best model reached 74.9% ± 6.2% across the dataset's official 10 folds. I used Grad-CAM to see which parts of each spectrogram drove the predictions.
+I trained two networks to recognise city sounds. Without augmentation they tied at about 70.7%. SpecAugment made the small one worse and took ResNet18 to 74.9% ± 6.2%, and the difference between those effects is significant (t = 4.96, p < 0.001).
 
-## Apps you can try
+## Other data work
 
-**[MediCore HMS](https://medicore-hms-alpha.vercel.app)** runs a hospital's day: registration, scheduling, records, pharmacy, labs, beds and billing, 17 modules in all. Each of the 8 staff roles gets its own dashboard, and permissions are checked in the middleware, the API and the interface. Next.js, TypeScript, Prisma, PostgreSQL. [Code](https://github.com/sidharthabhi/medicore-hms)
-
-**[Decision Intelligence Framework](https://dif-web.onrender.com)** reads a small business's monthly Excel sheet and suggests a hike, retain or review for each employee, with the reasoning shown. If the owner disagrees, it asks why and logs the answer. A review that took 2 to 4 hours by hand takes under 2 seconds. FastAPI, React, PostgreSQL, 86 automated tests. [Code](https://github.com/sidharthabhi/decision-intelligence-framework)
-
-**[Career Ledger](https://career-ledger-taupe.vercel.app)** tracks job applications and picks out the skills that keep coming up in the job descriptions you save. FastAPI, React, PostgreSQL. [Code](https://github.com/sidharthabhi/career-ledger)
-
-## Data work
-
-| Project | What I found or built |
+| | |
 |:--|:--|
-| [F1 Strategy Intelligence](https://github.com/sidharthabhi/f1-strategy-intelligence) | 208,962 laps from 149 races (2018 to 2024) in SQLite. 21 queries on undercuts, safety cars and tyre wear, all using one definition of a clean lap. |
-| Two Numbers Don't Match | A bank reconciliation exercise on synthetic data. Traced a ₹52.9 lakh gap to six causes, leaving ₹116.95 explained by currency truncation. |
-| Supply chain risk | Random Forest over 179K+ transactions and 45 suppliers, AUC 0.80, turned into 66 ranked recommendations in Power BI. |
-| Fashion search with OpenCLIP | One set of image embeddings that handles recommendations, duplicate detection and text search. |
+| Two Numbers Don't Match | Traced a ₹52.9 lakh gap between two synthetic bank systems to six causes, leaving ₹116.95 explained by currency truncation. |
+| Supply chain risk | Random Forest over 179K+ transactions and 45 suppliers, AUC 0.80, turned into 66 ranked recommendations. |
+| Fashion search with OpenCLIP | One set of image embeddings for recommendations, duplicate detection and text search. |
 
 ## Experience
 
