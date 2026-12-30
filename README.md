@@ -245,8 +245,6 @@ Completed **1,200+ RLHF tasks** on image-generation models: rating outputs, rewr
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/sidharthabhi/sidharthabhi/output/stats.svg" width="57%" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/sidharthabhi/sidharthabhi/output/langs.svg" width="41%" alt="Most used languages" />
 
 <img src="https://raw.githubusercontent.com/sidharthabhi/sidharthabhi/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution snake" />
 
